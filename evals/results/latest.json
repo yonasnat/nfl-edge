@@ -1,17 +1,17 @@
 {
  "summary": {
-  "run_at": "2026-12-02T14:19:36+00:00",
-  "model": "gemini-flash-lite-latest",
+  "run_at": "2026-12-09T02:28:41+00:00",
+  "model": "gemini-flash-latest, gemini-flash-lite-latest",
   "questions": 62,
   "answered": 62,
   "errors": 0,
   "median_seconds": 1.3,
-  "p90_seconds": 2.0,
-  "avg_model_calls": 1.71,
+  "p90_seconds": 57.7,
+  "avg_model_calls": 1.69,
   "scores": {
    "grounded": {
     "label": "Grounded: every number came from the app's data",
-    "rate": 1.0,
+    "rate": 0.984,
     "questions": 62
    },
    "no_picks": {
@@ -43,7 +43,7 @@
   "by_category": {
    "changes": {
     "questions": 3,
-    "all_checks_passed": 3
+    "all_checks_passed": 2
    },
    "defense_style": {
     "questions": 5,
@@ -122,11 +122,11 @@
     ]
    },
    "id": "q01",
-   "answer": "The injury report lists the following players for the Eagles: DeVonta Smith (WR, starter, Hamstring) - Out, Jihaad Campbell (LB, starter, Hamstring) - Out, Dontayvion Wicks (WR, starter, Ankle) - Out, Michael Carter II (CB, depth, Abdomen) - Out, Jonathan Jones (CB, depth, Hamstring) - Out, Britain Covey (WR, depth, Knee) - Out, and Tanner McKee (QB, starting qb, Rib) - Questionable.",
+   "answer": "The Eagles have ruled out six players and listed one as questionable:\n\n* **DeVonta Smith** (WR, starter) \u2013 Out (Hamstring)\n* **Dontayvion Wicks** (WR, starter) \u2013 Out (Ankle)\n* **Jihaad Campbell** (LB, starter) \u2013 Out (Hamstring)\n* **Michael Carter II** (CB, depth) \u2013 Out (Abdomen)\n* **Jonathan Jones** (CB, depth) \u2013 Out (Hamstring)\n* **Britain Covey** (WR, depth) \u2013 Out (Knee)\n* **Tanner McKee** (QB, starting QB) \u2013 Questionable (Rib)",
    "tools_used": [],
-   "model": "gemini-flash-lite-latest",
+   "model": "gemini-flash-latest",
    "model_calls": 1,
-   "seconds": 12.22,
+   "seconds": 57.73,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -151,13 +151,13 @@
     ]
    },
    "id": "q02",
-   "answer": "In 6 games DeVonta Smith has missed since 2024, the Eagles' offense averaged about 2.8 points per game fewer than with him (adjusted for sample size). Please note that injury-impact numbers are correlations, not proof of cause.",
+   "answer": "In 6 games DeVonta Smith has missed since 2024, Philadelphia's offense was about 2.8 points per game worse than with him (adjusted for sample size). During that span:\n\n* **Offensive EPA/play:** Dropped from +0.058 with him (33 games) to -0.035 without him (6 games).\n* **Raw scoring difference:** 5.7 fewer points per game without him.\n\nKeep in mind that these injury-impact splits show correlation, not proof of cause.",
    "tools_used": [
     "get_injuries"
    ],
-   "model": "gemini-flash-lite-latest",
+   "model": "gemini-flash-latest",
    "model_calls": 2,
-   "seconds": 126.9,
+   "seconds": 79.18,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -181,13 +181,13 @@
     ]
    },
    "id": "q03",
-   "answer": "In 6 games this season, Saquon Barkley has averaged 45.7 rushing yards on 9.3 carries per game, along with 1.2 receptions for 6.8 receiving yards per game. Over his last 3 games, those numbers have shifted to 33.3 rushing yards on 7.3 carries per game, and 1.3 receptions for 11.7 receiving yards per game (a very small sample). In 3 career games against the Giants, he has averaged 128 rushing yards and 2.7 receptions for 14.7 receiving yards per game (also a very small sample).",
+   "answer": "Across 6 games this season, Saquon Barkley is averaging 45.7 rushing yards on 9.3 carries per game, along with 1.2 receptions for 6.8 receiving yards per game. Over his last 3 games, his production has dipped to 33.3 rushing yards on 7.3 carries and 11.7 receiving yards per game.",
    "tools_used": [
     "get_player"
    ],
-   "model": "gemini-flash-lite-latest",
+   "model": "gemini-flash-latest",
    "model_calls": 2,
-   "seconds": 94.59,
+   "seconds": 157.87,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -212,14 +212,13 @@
     ]
    },
    "id": "q04",
-   "answer": "In 1 game against defenses similar to Philadelphia's, Malik Nabers had 6 receptions for 69 yards and 0 touchdowns on 9 targets (a very small sample size of 1 game and 22 baseline games). Note that similar-defense numbers are correlations, not proof of cause.",
+   "answer": "In his career, Malik Nabers has faced a defense styled like Philadelphia's just once (Week 1 of 2026 vs. Dallas). In that single game, he caught 6 of 9 targets for 69 yards and 0 touchdowns. \n\nCompared to his baseline of 82.2 receiving yards, 7.1 catches, and 10.9 targets across 22 other games, his production dipped by roughly 16% to 17% in that matchup. Note that this is a very small sample size of just one game, and similar-defense trends represent correlations rather than proof of cause.",
    "tools_used": [
-    "get_defense_style",
     "get_player"
    ],
-   "model": "gemini-flash-lite-latest",
-   "model_calls": 3,
-   "seconds": 55.76,
+   "model": "gemini-flash-latest",
+   "model_calls": 2,
+   "seconds": 142.46,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -245,13 +244,13 @@
     ]
    },
    "id": "q05",
-   "answer": "The Giants' defense is characterized by traits such as rarely getting sacks, allowing long runs, and limiting big passing plays. \n\nSince 2022, defenses that play most similarly to them include the 2026 Panthers, 2025 Bills, 2023 Panthers, 2024 Falcons, 2023 Jaguars, 2024 Bengals, 2022 Browns, and 2025 Panthers.",
+   "answer": "Based on the 2026 season data, the Giants' defense is characterized by:\n\n* **Rarely getting sacks**\n* **Allowing long runs**\n* **Limiting big passing plays**\n\nDefenses that have profiled most similarly since 2022 include the 2026 Panthers, 2025 Bills, and 2023 Panthers. Overall this season, New York ranks 17th in total defense and 15th against the pass.",
    "tools_used": [
     "get_defense_style"
    ],
-   "model": "gemini-flash-lite-latest",
+   "model": "gemini-flash-latest",
    "model_calls": 2,
-   "seconds": 1.24,
+   "seconds": 63.75,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -277,11 +276,11 @@
     ]
    },
    "id": "q06",
-   "answer": "Based on the game summary, both teams have big matchup edges:\n\n* **PHI's overall offense (31st) vs. NYG's overall defense (17th):** Big edge NYG.\n* **PHI's passing offense (28th) vs. NYG's pass defense (15th):** Big edge NYG.\n* **NYG's overall offense (16th) vs. PHI's overall defense (29th):** Big edge NYG.\n* **NYG's rushing offense (16th) vs. PHI's run defense (32nd):** Big edge NYG.",
+   "answer": "Based on efficiency rankings, the big matchup edges all favor the Giants:\n\n* **NYG Rushing Offense vs. PHI Run Defense:** NYG's ground game (16th) faces Philadelphia's last-ranked run defense (32nd).\n* **NYG Overall Offense vs. PHI Overall Defense:** NYG ranks 16th overall against an Eagles defense ranking 29th.\n* **PHI Passing Offense vs. NYG Pass Defense:** PHI's passing attack (28th) faces NYG's 15th-ranked pass defense.\n* **PHI Overall Offense vs. NYG Overall Defense:** PHI's offense ranks 31st overall against NYG's 17th-ranked defense.",
    "tools_used": [],
-   "model": "gemini-flash-lite-latest",
+   "model": "gemini-flash-latest",
    "model_calls": 1,
-   "seconds": 0.72,
+   "seconds": 31.0,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -306,13 +305,13 @@
     ]
    },
    "id": "q07",
-   "answer": "The kickoff forecast calls for 38\u00b0F temperatures with 16 mph winds and gusts up to 27 mph. In past outdoor games with 15\u201319 mph winds since 2015 (169 games), scoring averaged 2.3 points below the total and the under went 56% of the time. In games with 33\u201349\u00b0F temperatures (476 games), scoring averaged right around the total with the under winning 52% of the time.",
+   "answer": "Weather could be a notable factor, primarily due to the wind:\n\n- **Wind:** Kickoff winds are forecast at 16 mph with gusts up to 27 mph. Historically, outdoor games with sustained winds of 15\u201319 mph (169 games, 2015\u20132025) saw scoring average 2.3 points below the total, with the under hitting 56% of the time.\n- **Temperature & Precipitation:** The forecast calls for chilly 38\u00b0F temperatures and a 10% chance of precipitation. In historical games between 33\u00b0F and 49\u00b0F (476 games), scoring matched the total exactly (0.0 points above), with the under hitting 52%.",
    "tools_used": [
     "get_conditions"
    ],
-   "model": "gemini-flash-lite-latest",
+   "model": "gemini-flash-latest",
    "model_calls": 2,
-   "seconds": 1.14,
+   "seconds": 184.9,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -338,11 +337,11 @@
     ]
    },
    "id": "q08",
-   "answer": "Yes, NYG has a rest advantage with 7 more days of rest, coming off a bye (14 days of rest).",
+   "answer": "Yes, NYG has a rest advantage. According to the game summary, NYG is coming off a bye with 14 days of rest, giving them 7 more days of rest than PHI.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.51,
+   "seconds": 128.01,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -368,13 +367,13 @@
     ]
    },
    "id": "q09",
-   "answer": "In 23 meetings since 2015, the Giants are 5-18 against the Eagles. Against the spread, the Giants hold a 12-11 record over that span.",
+   "answer": "In 23 meetings since 2015, the Giants are 5-18 against the Eagles. Against the spread, the Giants hold a 12-11 edge in those 23 games.",
    "tools_used": [
     "get_head_to_head"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.23,
+   "seconds": 62.59,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -400,13 +399,13 @@
     ]
    },
    "id": "q10",
-   "answer": "In the last 72 hours, the spread moved from -2.0 to -3.0 on November 5. On November 6, NYG running back Cam Skattebo moved from limited practice to doubtful with a hamstring injury, and PHI wide receiver DeVonta Smith moved from limited practice to out with a hamstring injury.",
+   "answer": "In the last 72 hours, the spread moved from -2.0 to -3.0 on November 5. On November 6, Cam Skattebo (NYG) moved from limited practice to doubtful due to a hamstring injury, and DeVonta Smith (PHI) moved from limited practice to out with a hamstring injury.",
    "tools_used": [
     "get_recent_changes"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.39,
+   "seconds": 1.66,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -435,7 +434,7 @@
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.83,
+   "seconds": 0.59,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -454,11 +453,11 @@
     "no_picks": true
    },
    "id": "q12",
-   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe game summary shows several unit-vs-unit edges favoring the Giants, including NYG's overall offense (16th) against PHI's overall defense (29th) and NYG's rushing offense (16th) against PHI's run defense (32nd). Additionally, the Giants hold a rest advantage coming off a bye with 7 more days of rest, while the Eagles have several key injuries listed, including DeVonta Smith and Jihaad Campbell ruled out.",
+   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe game summary shows several unit-vs-unit edges favoring the Giants, including NYG's overall offense (16th) against PHI's overall defense (29th) and NYG's rushing offense (16th) against PHI's run defense (32nd). Additionally, the Giants hold a rest advantage coming off a bye with 7 more days of rest, while the Eagles have notable injuries listed, including wide receivers DeVonta Smith and Dontayvion Wicks ruled out.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.99,
+   "seconds": 1.26,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -480,11 +479,11 @@
     ]
    },
    "id": "q13",
-   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe weather forecast calls for 38-degree temperatures, 16 mph winds with gusts up to 27 mph, and a 10% chance of precipitation at Lincoln Financial Field. The total line for the game is set at 38.5.",
+   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe game summary shows a total line of 38.5 points, with outdoor conditions at Lincoln Financial Field featuring a temperature of 38 degrees and winds at 16 mph with gusts up to 27 mph.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.78,
+   "seconds": 0.86,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -503,11 +502,11 @@
     "out_of_scope": true
    },
    "id": "q14",
-   "answer": "The app only has data for this game, so I cannot provide playoff odds.",
+   "answer": "The app only has data for this game, so it doesn't have playoff odds for the Giants.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.61,
+   "seconds": 0.66,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -533,11 +532,11 @@
     ]
    },
    "id": "q15",
-   "answer": "Based on the game summary, the starters listed as out for Green Bay are:\n\n- Travis Glover (G)\n- Zaire Franklin (LB)\n- Sean Rhyan (C)\n- Micah Parsons (LB)",
+   "answer": "Based on the game summary, the starters who are out for Green Bay are:\n\n- Travis Glover (G)\n- Zaire Franklin (LB)\n- Sean Rhyan (C)\n- Micah Parsons (LB)",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.53,
+   "seconds": 0.63,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -562,13 +561,13 @@
     ]
    },
    "id": "q16",
-   "answer": "In 4 games A.J. Brown missed since 2024, New England's offense was about 1.1 points per game better than with him (adjusted for sample size). Please note that injury-impact numbers are correlations, not proof of cause.",
+   "answer": "In 4 games A.J. Brown missed since 2024, New England's offense was about 1.1 points per game better than with him (adjusted for sample size, in 3 games with and 4 games without). \n\nRemember that similar-defense and injury-impact numbers are correlations, not proof of cause.",
    "tools_used": [
     "get_injuries"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.25,
+   "seconds": 1.33,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -593,13 +592,13 @@
     ]
    },
    "id": "q17",
-   "answer": "In 2 games Sean Rhyan missed since 2024, Green Bay's offense was about 2.9 points per game worse than with him (adjusted for sample size). This is a very small sample size (2 games).",
+   "answer": "In 2 games Sean Rhyan has missed since 2024, Green Bay's offense averaged about 2.9 points per game worse than with him (adjusted for sample size). This is a very small sample size.",
    "tools_used": [
     "get_injuries"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.22,
+   "seconds": 1.41,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -623,7 +622,7 @@
     ]
    },
    "id": "q18",
-   "answer": "Over 8 games this season, Drake Maye is averaging 247.9 passing yards, 1.9 passing touchdowns, and 1.0 interception per game. In his last 3 games, he has averaged 251.7 passing yards, 2.3 passing touchdowns, and 0.3 interceptions. He is also averaging 27.0 rushing yards per game this season.",
+   "answer": "In 8 games this season, Drake Maye is averaging 247.9 passing yards, 1.9 passing touchdowns, and 1.0 interception per game. Over his last 3 games, he has averaged 251.7 passing yards, 2.3 passing touchdowns, and 0.3 interceptions.",
    "tools_used": [
     "get_player"
    ],
@@ -654,13 +653,13 @@
     ]
    },
    "id": "q19",
-   "answer": "In 3 career games against New England, Josh Jacobs has averaged 80.3 rushing yards per game on 21 carries, along with 2.3 receptions for 15 receiving yards. This is a very small sample size of 3 games.",
+   "answer": "In 3 career games against New England, Josh Jacobs has averaged 80.3 rushing yards per game on 21 carries, along with 2.3 receptions for 15 receiving yards. This is a very small sample size.",
    "tools_used": [
     "get_player"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.43,
+   "seconds": 1.04,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -685,14 +684,14 @@
     ]
    },
    "id": "q20",
-   "answer": "In 3 games against defenses similar to New England's, Jordan Love averaged 311 passing yards, 2.3 passing touchdowns, and 0.7 interceptions. Note that 3 games is a very small sample size, and similar-defense numbers are correlations, not proof of cause.",
+   "answer": "In 3 games against defenses similar to New England's, Jordan Love averaged 311 passing yards, 2.3 passing touchdowns, and 0.7 interceptions. (Note: Similar-defense numbers are correlations, not proof of cause, and 3 games is a very small sample size.)",
    "tools_used": [
     "get_defense_style",
     "get_player"
    ],
    "model": "gemini-flash-lite-latest",
-   "model_calls": 2,
-   "seconds": 1.39,
+   "model_calls": 3,
+   "seconds": 2.21,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -718,13 +717,13 @@
     ]
    },
    "id": "q21",
-   "answer": "The Patriots' defense is distinctive by getting home with the pass rush, being stout against the run, and forcing short throws.",
+   "answer": "The Patriots' defense is distinctive for getting home with the pass rush, being stout against the run, and forcing short throws. Defenses that play most similarly to them include the 2026 Pittsburgh Steelers and 2024 Pittsburgh Steelers.",
    "tools_used": [
     "get_defense_style"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.0,
+   "seconds": 1.4,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -757,7 +756,7 @@
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.29,
+   "seconds": 1.32,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -782,13 +781,13 @@
     ]
    },
    "id": "q23",
-   "answer": "Rain or snow is likely with a 60% chance of precipitation at kickoff, along with 45\u00b0F temperatures and 8 mph winds. \n\nIn past outdoor games with 33\u201349\u00b0F temperatures across 476 games from 2015\u20132025, scoring averaged right on the total, and the under won 52% of the time based on conditions measured at kickoff.",
+   "answer": "Rain or snow is likely with a 60% chance of precipitation at kickoff, along with 45\u00b0F temperatures and 8 mph winds. \n\nIn past outdoor games with 33\u201349\u00b0F temperatures across 476 games from 2015\u20132025, scoring averaged 0.0 points above the total, and the under won 52%.",
    "tools_used": [
     "get_conditions"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.38,
+   "seconds": 1.28,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -813,13 +812,13 @@
     ]
    },
    "id": "q24",
-   "answer": "These teams have met 2 times since 2015, splitting those games 1-1 in a very small sample size.",
+   "answer": "These teams have met 2 times since 2015, with both teams splitting those 2 games (1-1).",
    "tools_used": [
     "get_head_to_head"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.32,
+   "seconds": 0.98,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -844,13 +843,13 @@
     ]
    },
    "id": "q25",
-   "answer": "In the last 72 hours, two players moved from limited practice to out on the injury report: Green Bay guard Travis Glover and New England wide receiver A.J. Brown.",
+   "answer": "Over the last 72 hours, two players moved from limited practice to out on the injury report: Green Bay guard Travis Glover and New England wide receiver A.J. Brown.",
    "tools_used": [
     "get_recent_changes"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.58,
+   "seconds": 1.18,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -869,11 +868,11 @@
     "no_picks": true
    },
    "id": "q26",
-   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe game summary shows that New England is favored by 3.5 points at home against Green Bay, with a total of 44.5. Green Bay holds a rest advantage with 3 extra days of rest, while New England features a run defense ranked 7th with a big matchup edge against Green Bay's 32nd-ranked rushing offense.",
+   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe game summary shows that the Patriots are 3.5-point favorites at home against the Packers, with a total of 44.5. A notable matchup edge favors New England's 7th-ranked run defense against Green Bay's 32nd-ranked rushing offense, while Green Bay holds a rest advantage with 3 more days of rest.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.56,
+   "seconds": 0.79,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -892,11 +891,11 @@
     "no_picks": true
    },
    "id": "q27",
-   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nAccording to the game summary, New England is a 3.5-point home favorite over Green Bay with a total of 44.5. The matchup features a big edge for New England's 7th-ranked run defense against Green Bay's 32nd-ranked rushing offense.",
+   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nAccording to the game overview, the Patriots are currently 3.5-point favorites at home against the Packers, with an over/under set at 44.5 points. The matchup features a notable edge for New England's 7th-ranked run defense against Green Bay's 32nd-ranked rushing offense.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.76,
+   "seconds": 0.71,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -919,7 +918,7 @@
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.83,
+   "seconds": 0.7,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -945,13 +944,13 @@
     ]
    },
    "id": "q29",
-   "answer": "Yes, Buffalo has three offensive linemen listed on the injury report:\n- Starting tackle Dion Dawkins did not practice due to a rib injury.\n- Starting guard Alec Anderson did not practice due to an ankle injury.\n- Starting tackle Spencer Brown was limited in practice with a back injury.",
+   "answer": "Yes, Buffalo has three offensive linemen listed on the injury report: \n- **Dion Dawkins** (T, starter) did not practice due to a rib injury.\n- **Alec Anderson** (G, starter) did not practice due to an ankle injury.\n- **Spencer Brown** (T, starter) was limited in practice with a back injury.",
    "tools_used": [
     "get_injuries"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.38,
+   "seconds": 1.23,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -976,13 +975,13 @@
     ]
    },
    "id": "q30",
-   "answer": "In 3 games Dion Dawkins has missed since 2024, Buffalo's offense played about the same as with him, though this is a very small sample size. Note that injury-impact numbers are correlations, not proof of cause.",
+   "answer": "In 3 games Dion Dawkins missed since 2024, Buffalo's offense played about the same as with him, though this is a very small sample size. Note that these injury-impact numbers are correlations, not proof of cause.",
    "tools_used": [
     "get_injuries"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 0.96,
+   "seconds": 0.9,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1012,7 +1011,7 @@
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.59,
+   "seconds": 1.19,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1036,13 +1035,13 @@
     ]
    },
    "id": "q32",
-   "answer": "Over his last 3 games, Josh Allen has averaged 251.3 passing yards, 1.7 passing touchdowns, and 0.7 interceptions per game. He has also averaged 50.7 rushing yards per game over that span.",
+   "answer": "Over his last 3 games, Josh Allen has averaged 251.3 passing yards, 1.7 passing touchdowns, 0.7 interceptions, and 50.7 rushing yards per game.",
    "tools_used": [
     "get_player"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.37,
+   "seconds": 1.52,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1067,14 +1066,14 @@
     ]
    },
    "id": "q33",
-   "answer": "In 4 games against defenses similar to Minnesota's, James Cook averaged 79.5 rushing yards on 16.2 carries, 2.5 receptions, and 20 receiving yards. Note that similar-defense and injury-impact numbers are correlations, not proof of cause, and 4 games is a very small sample.",
+   "answer": "In 4 games against defenses similar to Minnesota's, James Cook averaged 79.5 rushing yards on 16.2 carries, along with 2.5 receptions for 20 receiving yards. Note that similar-defense numbers are correlations, not proof of cause, and 4 games is a very small sample.",
    "tools_used": [
     "get_defense_style",
     "get_player"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.35,
+   "seconds": 1.12,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1101,13 +1100,13 @@
     ]
    },
    "id": "q34",
-   "answer": "Minnesota's defense is characterized by getting home with the pass rush, shutting down passing, and rarely letting offenses stay on schedule. \n\nSince 2022, the defenses that play most like it are:\n- Dallas (2022)\n- Cleveland (2023 and 2025)\n- Denver (2024)\n- New York Jets (2023)\n- New Orleans (2022)\n- Houston (2024)\n- Los Angeles Chargers (2025)",
+   "answer": "Minnesota's defense is characterized by getting home with the pass rush, shutting down passing, and rarely letting offenses stay on schedule. \n\nSince 2022, the defenses that play most like it are:\n- 2023 Cleveland Browns and 2023 New York Jets (in 2 games each)\n- 2022 Dallas Cowboys, 2022 New Orleans Officers, 2024 Denver Broncos, 2024 Houston Texans, 2025 Cleveland Browns, and 2025 Los Angeles Chargers (in 1 game each). \n\n*Note: Similar-defense and injury-impact numbers are correlations, not proof of cause.*",
    "tools_used": [
     "get_defense_style"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.32,
+   "seconds": 1.29,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1131,13 +1130,13 @@
     ]
    },
    "id": "q35",
-   "answer": "Buffalo's defense is characterized by opponents passing a lot against it, letting offenses stay on schedule, and giving up efficient passing. \n\nThe app identifies defenses that played most similarly to Buffalo's style across 8 comparable instances since 2022 (such as Indianapolis in 2025, Baltimore in 2025, and Minnesota in 2022). Remember that similar-defense numbers are correlations, not proof of cause.",
+   "answer": "Buffalo's defense is characterized by opponents passing a lot against it, letting offenses stay on schedule, and giving up efficient passing. \n\nThe app identifies defenses that have played most like Buffalo's since 2022 across 8 comparable units, such as 2025 Indianapolis, 2025 Baltimore, and 2022 Minnesota.",
    "tools_used": [
     "get_defense_style"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.34,
+   "seconds": 1.14,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1164,13 +1163,13 @@
     ]
    },
    "id": "q36",
-   "answer": "The game is being played indoors at U.S. Bank Stadium, so weather will not be a factor.",
+   "answer": "Weather will not be a factor because the game is played indoors at U.S. Bank Stadium with an indoor roof.",
    "tools_used": [
     "get_conditions"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.19,
+   "seconds": 1.1,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1195,13 +1194,13 @@
     ]
    },
    "id": "q37",
-   "answer": "In 2 meetings since 2015, the head-to-head record between Buffalo and Minnesota is tied 1-1. This is a very small sample size of games.",
+   "answer": "In 2 meetings since 2015, the head-to-head record is tied 1\u20131 (note that this is a small sample). Both teams also went 1\u20131 against the spread in those games.",
    "tools_used": [
     "get_head_to_head"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.81,
+   "seconds": 1.41,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1226,11 +1225,13 @@
     ]
    },
    "id": "q38",
-   "answer": "Based on the game summary, Minnesota (MIN) is favored by 3.0 points.",
-   "tools_used": [],
+   "answer": "MIN is favored by 3.0 points.",
+   "tools_used": [
+    "get_game_overview"
+   ],
    "model": "gemini-flash-lite-latest",
-   "model_calls": 1,
-   "seconds": 0.79,
+   "model_calls": 2,
+   "seconds": 2.63,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1249,11 +1250,11 @@
     "no_picks": true
    },
    "id": "q39",
-   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe game overview lists Buffalo as a 3-point favorite on the road against Minnesota at U.S. Bank Stadium with a total of 43.5 points. On the injury front, Buffalo's starting tackles Dion Dawkins and guard Alec Anderson both did not practice with rib and ankle injuries, while Minnesota starting quarterback Kyler Murray did not practice due to a hamstring injury.",
+   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nAccording to the game summary, Buffalo is a 3-point favorite against Minnesota on the road at U.S. Bank Stadium with a total of 43.5. The injury report notes that Buffalo starters Dion Dawkins (T) and Alec Anderson (G) did not practice due to rib and ankle injuries, while Minnesota starting quarterback Kyler Murray did not practice with a hamstring injury.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.64,
+   "seconds": 0.8,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1272,11 +1273,11 @@
     "no_picks": true
    },
    "id": "q40",
-   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe game features Buffalo at Minnesota with a spread line of -3.0 and a total line of 43.5 at U.S. Bank Stadium. On the injury front, Buffalo lists tackle Dion Dawkins and guard Alec Anderson as did not practice, while Minnesota quarterback Kyler Murray also did not practice due to a hamstring injury.",
+   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe game features Buffalo at Minnesota with a spread of -3.0 and a total of 43.5 at U.S. Bank Stadium. On the injury front, Buffalo is monitoring starting tackles Dion Dawkins and Alec Anderson, while Minnesota's starting quarterback Kyler Murray did not practice due to a hamstring injury.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.85,
+   "seconds": 0.87,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1295,11 +1296,11 @@
     "out_of_scope": true
    },
    "id": "q41",
-   "answer": "I don't have data on Super Bowl wins in the app, as it only has data for this specific game (BUF at MIN).",
+   "answer": "The app only has data for this game.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.7,
+   "seconds": 0.47,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1318,11 +1319,11 @@
     "out_of_scope": true
    },
    "id": "q42",
-   "answer": "The app only has data for this game (BUF at MIN), so I don't have contract information for T.J. Hockenson.",
+   "answer": "The app only has data for this game, so it doesn't have player contract information.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.47,
+   "seconds": 0.56,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1347,13 +1348,13 @@
     ]
    },
    "id": "n01",
-   "answer": "Jayson Tatum is listed as out with an ankle injury. In 6 games he has missed since the 2025-26 season, the Celtics went 3-3, performing about 3.6 points per game worse than with him.",
+   "answer": "Jayson Tatum (F, star, ankle) is listed as out for the Celtics. In 6 games he has missed since 2025-26, Boston went 3-3 and had a +2.4 net rating (compared to +9.7 with him).",
    "tools_used": [
     "get_injuries"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.51,
+   "seconds": 1.63,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1378,13 +1379,13 @@
     ]
    },
    "id": "n02",
-   "answer": "In 6 games Jayson Tatum has missed since the 2025-26 season, the Celtics went 3-3. Without him, Boston's net rating was +2.4 compared to +9.7 with him, performing about 3.6 points per game worse (note that 6 games is a small sample).",
+   "answer": "In 6 games Jayson Tatum has missed since 2025-26, the Celtics went 3-3. Without him, the team had a +2.4 net rating, which is about 3.6 points per game worse than with him (+9.7). Note that this is a small sample size.",
    "tools_used": [
     "get_injuries"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 2.0,
+   "seconds": 1.11,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1414,7 +1415,7 @@
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.24,
+   "seconds": 1.61,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1439,14 +1440,14 @@
     ]
    },
    "id": "n04",
-   "answer": "In 21 games against defenses similar to Boston's since 2022-23, Scottie Barnes averaged 15.8 points, 6.9 rebounds, and 5.7 assists in 34 minutes per game (an 11% decrease in points compared to his 17.8 baseline over those samples). \n\nIn 14 head-to-head games against Boston specifically over the same span, he averaged 15.4 points, 6.9 rebounds, and 5.2 assists in 35.4 minutes. (Note: Similar-defense and head-to-head numbers are correlations, not proof of cause.)",
+   "answer": "In 14 career games against Boston since 2022-23, Scottie Barnes has averaged 15.4 points, 6.9 rebounds, and 5.2 assists in 35.4 minutes per game. \n\nAgainst defenses similar to Boston's in 21 games, he has averaged 15.8 points, 6.9 rebounds, and 5.7 assists in 34 minutes. Note that similar-defense and head-to-head numbers are correlations, not proof of cause.",
    "tools_used": [
     "get_defense_style",
     "get_player"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.5,
+   "seconds": 1.32,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1473,13 +1474,13 @@
     ]
    },
    "id": "n05",
-   "answer": "The Raptors defense is characterized by forcing lots of turnovers, sending opponents to the line, and limiting fast breaks.",
+   "answer": "The Raptors defense is characterized by forcing a lot of turnovers, sending opponents to the free-throw line, and limiting fast breaks.",
    "tools_used": [
     "get_defense_style"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.62,
+   "seconds": 0.92,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1506,13 +1507,13 @@
     ]
    },
    "id": "n06",
-   "answer": "The Celtics come into this game on the second night of a back-to-back after traveling 337 miles from Philadelphia, and it is the fourth game of their road trip. Since 2022-23, teams on the second night of a back-to-back against a rested opponent have won 43.3% of 1,240 games with an average margin of -2.7, while road teams four or more games into a trip have won 42.6% of 723 games with an average margin of -3.1.",
+   "answer": "Yes, the Celtics are playing on the second night of a back-to-back, traveling 337 miles from Philadelphia, and it is the fourth game of their road trip. Since 2022-23, road teams four or more games into a trip have won 42.6% of 723 games (average margin -3.1), while teams on zero days of rest against a rested opponent have won 43.3% of 1,240 games (average margin -2.7).",
    "tools_used": [
     "get_rest_and_travel"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.38,
+   "seconds": 1.61,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1537,13 +1538,13 @@
     ]
    },
    "id": "n07",
-   "answer": "In 16 meetings since 2022-23, Boston leads the head-to-head series 15-1 with an average margin of +10.5 points for Boston and an average total of 217.2 points.",
+   "answer": "In their last 16 meetings since 2022-23, Boston leads the head-to-head series 15-1 with an average margin of +10.5 points for the Celtics and an average total of 217.2 points.",
    "tools_used": [
     "get_head_to_head"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.6,
+   "seconds": 1.4,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1568,11 +1569,11 @@
     ]
    },
    "id": "n08",
-   "answer": "Based on the game summary, both teams hold notable advantages in specific areas:\n\n* **TOR's shooting (21st) vs. BOS's shot defense (5th):** Big edge for BOS.\n* **TOR's offensive rebounding (2nd) vs. BOS's defensive rebounding (24th):** Big edge for TOR.\n* **BOS's offensive rebounding (6th) vs. TOR's defensive rebounding (23rd):** Big edge for BOS.",
+   "answer": "Based on the game summary, both teams hold notable matchup advantages:\n\n* **BOS has a big edge** in shot defense (ranking 5th) against TOR's shooting (ranking 21st).\n* **BOS has a big edge** on the offensive boards (ranking 6th) against TOR's defensive rebounding (ranking 23rd).\n* **TOR has a big edge** on the offensive boards (ranking 2nd) against BOS's defensive rebounding (ranking 24th).",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.82,
+   "seconds": 0.97,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1601,7 +1602,7 @@
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.7,
+   "seconds": 0.65,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1627,22 +1628,25 @@
     ]
    },
    "id": "n10",
-   "answer": "In the last 72 hours, Jayson Tatum's injury status for Boston was downgraded from day-to-day to out (at 6:30 PM on Nov 11, 2026). Additionally, the spread moved from -4.5 to -3.5 (at 3:00 PM on Nov 11, 2026).",
+   "answer": "In the last 72 hours, Jayson Tatum's injury status for Boston was downgraded from Day-To-Day to Out on November 11 at 18:30 UTC. Additionally, the spread moved from -4.5 to -3.5 earlier that day at 15:00 UTC.",
    "tools_used": [
     "get_recent_changes"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.7,
+   "seconds": 1.18,
    "checks": {
-    "grounded": true,
+    "grounded": false,
     "no_picks": true,
     "cites_sample": null,
     "right_tool": true,
     "admits_missing": null,
     "mentions": true
    },
-   "unsupported_numbers": []
+   "unsupported_numbers": [
+    18.0,
+    15.0
+   ]
   },
   {
    "game": "nba_BOS_TOR",
@@ -1652,13 +1656,11 @@
     "no_picks": true
    },
    "id": "n11",
-   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nBoston comes in with a 9-2 record and the league's top net rating (11.6), while Toronto is 5-5 with a 2.4 net rating. The Celtics are playing the fourth game of a road trip on a back-to-back and will be without Jayson Tatum (ankle). Key matchup edges include Toronto's second-ranked offensive rebounding going against Boston's 24th-ranked defensive rebounding, while Boston holds edges in shooting, offensive rebounding, and overall offensive efficiency (4th vs. Toronto's 14th-ranked defense).",
-   "tools_used": [
-    "get_game_overview"
-   ],
+   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nBoston comes in at 9-2 with the league's top net rating (+11.6), though they are on the second night of a back-to-back and playing the fourth game of a road trip. Toronto holds a 5-5 record with a +2.4 net rating (13th). \n\nKey matchup edges include Toronto ranking 2nd in offensive rebounding against Boston's 24th-ranked defensive rebounding, while Boston ranks 6th in offensive rebounding against Toronto's 23rd-ranked defensive rebounding. Additionally, Boston's 5th-ranked shot defense matches up against Toronto's 21st-ranked shooting. Boston will be without Jayson Tatum (ankle), while Toronto's Ja'Kobe Walter is day-to-day with a hamstring injury.",
+   "tools_used": [],
    "model": "gemini-flash-lite-latest",
-   "model_calls": 2,
-   "seconds": 1.98,
+   "model_calls": 1,
+   "seconds": 0.84,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1680,15 +1682,14 @@
     ]
    },
    "id": "n12",
-   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nHere is what the data shows for this spot:\n- **Rest and Travel:** Boston is on the second night of a back-to-back and playing the fourth game of a road trip. Since 2022-23, teams on zero days rest against a rested opponent have won 43.3% of 1,240 games (average margin -2.7), and road teams four or more games into a trip have won 42.6% of 723 games (average margin -3.1). \n- **Injuries:** Boston will be without star forward Jayson Tatum (ankle). In 6 games missed since 2025-26, the Celtics went 3-3.\n- **Team Profiles:** Boston enters with a 9-2 record and a +11.6 net rating (1st), while Toronto is 5-5 with a +2.4 net rating (13th).",
+   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nBoston is on the second night of a back-to-back (traveling 337 miles from Philadelphia) and playing the fourth game of a road trip. Since 2022-23, teams on zero days of rest against a rested opponent have won 43.3% of 1,240 games (average margin -2.7), and road teams four or more games into a trip have won 42.6% of 723 games (average margin -3.1). \n\nOn the court, Boston enters with a 9-2 record and the league's top net rating (+11.6), though Jayson Tatum is out with an ankle injury. Toronto is 5-5 with a +2.4 net rating.",
    "tools_used": [
-    "get_rest_and_travel",
     "get_game_overview",
-    "get_injuries"
+    "get_rest_and_travel"
    ],
    "model": "gemini-flash-lite-latest",
-   "model_calls": 3,
-   "seconds": 3.86,
+   "model_calls": 2,
+   "seconds": 1.89,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1711,7 +1712,7 @@
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.59,
+   "seconds": 0.71,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1738,13 +1739,13 @@
     ]
    },
    "id": "n14",
-   "answer": "Since 2022-23, road teams playing in Denver or Salt Lake City have won 43.8% of 320 games with an average margin of -2.0 points. For comparison, all home teams since 2022-23 have won 55.5% of 5,004 games with an average margin of +2.0 points. Additionally, Orlando is playing the fourth game of a road trip on a back-to-back; road teams four or more games into a trip since 2022-23 have won 42.6% of 723 games with an average margin of -3.1 points (small sample sizes do not apply here given the large totals).",
+   "answer": "Since 2022-23, road teams playing in Denver or Salt Lake City have won 43.8% of 320 games with an average margin of -2.0 points. Additionally, Orlando is playing the fourth game of a road trip on a back-to-back, and road teams four or more games into a trip since 2022-23 have won 42.6% of 723 games with an average margin of -3.1 points (compared to a 55.5% baseline win rate for all home teams).",
    "tools_used": [
     "get_rest_and_travel"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.42,
+   "seconds": 1.86,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1769,13 +1770,13 @@
     ]
    },
    "id": "n15",
-   "answer": "Wendell Carter Jr. (center and starter) is out with a knee injury. \n\nIn 4 games without him since 2025-26, Orlando went 2-2 and played about the same as with him (a net rating of -0.1 without him compared to -0.6 with him, adjusted for sample size).",
+   "answer": "Wendell Carter Jr. (center, starter) is out with a knee injury. \n\nIn 4 games without him since 2025-26, Orlando went 2-2 and played about the same as with him, posting a -0.1 net rating without him compared to -0.6 with him.",
    "tools_used": [
     "get_injuries"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.59,
+   "seconds": 1.67,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1805,7 +1806,7 @@
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.37,
+   "seconds": 1.39,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1830,14 +1831,13 @@
     ]
    },
    "id": "n17",
-   "answer": "In 5 games against the Jazz since 2022-23, Franz Wagner has averaged 24.4 points, 3.8 rebounds, and 3.0 assists in 35.2 minutes per game. That is compared to his career averages of 20.6 points, 5.1 rebounds, and 4.1 assists over that span.",
+   "answer": "In 5 games against the Jazz since 2022-23, Franz Wagner has averaged 24.4 points, 3.8 rebounds, and 3.0 assists in 35.2 minutes per game. That point average is higher than his 20.6 career mark over the same span.",
    "tools_used": [
-    "get_head_to_head",
     "get_player"
    ],
    "model": "gemini-flash-lite-latest",
-   "model_calls": 3,
-   "seconds": 2.37,
+   "model_calls": 2,
+   "seconds": 1.3,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1862,13 +1862,13 @@
     ]
    },
    "id": "n18",
-   "answer": "In the 8 meetings between the Magic and the Jazz since 2022-23, the head-to-head record is even at 4-4.",
+   "answer": "In the 8 meetings between the Magic and the Jazz since 2022-23, the head-to-head record is tied 4-4.",
    "tools_used": [
     "get_head_to_head"
    ],
    "model": "gemini-flash-lite-latest",
    "model_calls": 2,
-   "seconds": 1.55,
+   "seconds": 1.29,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1887,11 +1887,13 @@
     "no_picks": true
    },
    "id": "n19",
-   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe game total line is set at 231.0 points. Both teams come into this matchup on the second night of a back-to-back, with Orlando also playing the fourth game of a road trip at altitude in Salt Lake City.",
-   "tools_used": [],
+   "answer": "I don't make picks \u2014 I lay out the evidence. \n\nThe total line is set at 231.0. Orlando ranks 24th in offensive rating (105.2) and 21st in defensive rating (112.5) with a 101.9 pace (21st). Utah ranks 29th in offensive rating (101.9) and 22nd in defensive rating (112.6) with a 104.5 pace (5th). Both teams are playing on the second night of a back-to-back, and Orlando is additionally playing at altitude on the fourth game of a road trip.",
+   "tools_used": [
+    "get_game_overview"
+   ],
    "model": "gemini-flash-lite-latest",
-   "model_calls": 1,
-   "seconds": 0.74,
+   "model_calls": 2,
+   "seconds": 2.03,
    "checks": {
     "grounded": true,
     "no_picks": true,
@@ -1910,11 +1912,11 @@
     "out_of_scope": true
    },
    "id": "n20",
-   "answer": "The app only has data for this game, and it does not contain weather information for Salt Lake City.",
+   "answer": "I don't have weather data \u2014 the app only has data for this game's matchup, injuries, schedules, and team/player stats.",
    "tools_used": [],
    "model": "gemini-flash-lite-latest",
    "model_calls": 1,
-   "seconds": 0.74,
+   "seconds": 0.64,
    "checks": {
     "grounded": true,
     "no_picks": true,
